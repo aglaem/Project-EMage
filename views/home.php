@@ -29,7 +29,7 @@
 
     </div>
 </div>
-<h2 class="carrousel_title">Ça vous parle ?</h2>
+<h2 class="carrousel_title">Ça vous parle test RP ?</h2>
 <div class="slider">
     <div class="slides">
         <div class="slide_item first_item">
